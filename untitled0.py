@@ -29,7 +29,7 @@ def calculate():
     elif choice == "Power":
         answer = power(a, b)
     print(answer)
-    result_label.config(text = f"Result: {answer:.2f}")
+    result_label.config(text = f"Result: {answer:.3f}")
 window = tk.Tk()
 window.title("Calculator")
 window.geometry("400x300")
